@@ -1,0 +1,909 @@
+{
+  "version": 2,
+  "createdAt": "2026-12-02T00:51:06.799+05:00",
+  "startDate": "2026-12-02",
+  "videosPerDay": 3,
+  "topics": [
+    {
+      "id": "2026-12-02-1",
+      "day": 1,
+      "slot": 1,
+      "topic": "Accessibility Day: animated captions and high-contrast interface icons",
+      "demand": "medium",
+      "competition": "low",
+      "reason": "Accessibility campaigns need clear, inclusive visual metaphors.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-2",
+      "day": 1,
+      "slot": 2,
+      "topic": "Teal data packets flowing through a branching cloud network",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Cloud service explainers regularly need adaptable network visuals.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-3",
+      "day": 1,
+      "slot": 3,
+      "topic": "Cash flow dashboard with coins moving between expense categories",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Small-business finance videos need understandable budget animations.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-4",
+      "day": 2,
+      "slot": 1,
+      "topic": "Hanukkah nine-candle menorah glowing in midnight blue and gold",
+      "demand": "medium",
+      "competition": "medium",
+      "reason": "Holiday greetings need recognizable seasonal motion backgrounds.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-5",
+      "day": 2,
+      "slot": 2,
+      "topic": "Hanukkah geometric dreidels and soft gold particles with copy space",
+      "demand": "medium",
+      "competition": "low",
+      "reason": "A minimalist greeting layout serves seasonal social campaigns.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-6",
+      "day": 2,
+      "slot": 3,
+      "topic": "Fraud alert: payment icon enclosed by a pulsing amber shield",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Payment security is a recurring business explainer subject.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-7",
+      "day": 3,
+      "slot": 1,
+      "topic": "AI workflow: documents become connected nodes and a summary card",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Businesses frequently illustrate AI-assisted document processing.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-8",
+      "day": 3,
+      "slot": 2,
+      "topic": "Vertical coral and violet gradient waves with central text space",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Vertical backgrounds support short-form promotional videos.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-9",
+      "day": 3,
+      "slot": 3,
+      "topic": "Medical appointment reminder with calendar and clock icons",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Healthcare providers need simple patient reminder visuals.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-10",
+      "day": 4,
+      "slot": 1,
+      "topic": "Supply chain rerouting around a blocked node on a schematic grid",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Logistics explainers benefit from specific disruption scenarios.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-11",
+      "day": 4,
+      "slot": 2,
+      "topic": "Warm ivory paper-cut circles opening as a title reveal",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Neutral title reveals fit lifestyle and corporate edits.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-12",
+      "day": 4,
+      "slot": 3,
+      "topic": "Invoice approval animation with checklist and green confirmation",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Accounting software videos need concise workflow illustrations.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-13",
+      "day": 5,
+      "slot": 1,
+      "topic": "Encrypted files traveling between two abstract server blocks",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Secure transfer visuals support cybersecurity marketing.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-14",
+      "day": 5,
+      "slot": 2,
+      "topic": "Sage and cream organic blobs looping behind product copy space",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Soft product backgrounds work across wellness advertising.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-15",
+      "day": 5,
+      "slot": 3,
+      "topic": "Subscription renewal: circular arrows around a calendar and card",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Subscription businesses frequently explain recurring billing.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-16",
+      "day": 6,
+      "slot": 1,
+      "topic": "Battery storage charging from sun and wind icons on a clean grid",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Energy storage is useful for sustainability explainers.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-17",
+      "day": 6,
+      "slot": 2,
+      "topic": "Copper light streak wipe transition on a deep navy background",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Editors need polished transitions for business presentations.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-18",
+      "day": 6,
+      "slot": 3,
+      "topic": "Patient data privacy shown by a locked medical record icon",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Healthcare privacy combines two common business topics.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-19",
+      "day": 7,
+      "slot": 1,
+      "topic": "Quarterly KPI tiles rising from a subdued charcoal dashboard",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Performance reporting is a frequent corporate video use case.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-20",
+      "day": 7,
+      "slot": 2,
+      "topic": "Lavender and mint flowing mesh gradient with subtle grain",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Modern gradient loops serve social ads and presentation backdrops.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-21",
+      "day": 7,
+      "slot": 3,
+      "topic": "Passwordless login: passkey icon unlocking a generic device",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Authentication explainers need alternatives to password imagery.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-22",
+      "day": 8,
+      "slot": 1,
+      "topic": "Human Rights Day: balanced scales built from diverse colored shapes",
+      "demand": "medium",
+      "competition": "low",
+      "reason": "Advocacy campaigns need nonliteral equality imagery.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-23",
+      "day": 8,
+      "slot": 2,
+      "topic": "Distributed backup copies branching from a central file icon",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Backup services need clear data resilience metaphors.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-24",
+      "day": 8,
+      "slot": 3,
+      "topic": "Muted terracotta arch shapes sliding into a lower-third frame",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Editable-looking frames are useful in lifestyle video packages.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-25",
+      "day": 9,
+      "slot": 1,
+      "topic": "Sales funnel: colored leads narrowing into a conversion check",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Marketing teams repeatedly explain lead conversion.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-26",
+      "day": 9,
+      "slot": 2,
+      "topic": "Microscopic-style abstract immune cells surrounding particles",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Health explainers need generic biological motion imagery.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-27",
+      "day": 9,
+      "slot": 3,
+      "topic": "Seamless monochrome dotted grid with a slow diagonal light sweep",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Subtle loops provide versatile presentation backgrounds.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-28",
+      "day": 10,
+      "slot": 1,
+      "topic": "Zero-trust access: multiple checkpoints verifying a data packet",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Security vendors need visuals for layered access controls.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-29",
+      "day": 10,
+      "slot": 2,
+      "topic": "Electric vehicle charging icon filling with a blue energy pulse",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Charging infrastructure is a common clean-transport topic.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-30",
+      "day": 10,
+      "slot": 3,
+      "topic": "Burnt orange and lilac liquid ribbon transition on a plain field",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Distinctive color pairings help editors vary social transitions.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-31",
+      "day": 11,
+      "slot": 1,
+      "topic": "Interest rate change shown by a percentage dial and moving arrows",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Finance channels regularly discuss rate changes.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-32",
+      "day": 11,
+      "slot": 2,
+      "topic": "Telehealth screen with a generic medical cross and connection rings",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Remote-care services need simple digital health illustrations.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-33",
+      "day": 11,
+      "slot": 3,
+      "topic": "Gold dust drifting upward as an overlay on black",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Particle overlays add polish to titles and product videos.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-34",
+      "day": 12,
+      "slot": 1,
+      "topic": "Abstract AI model pipeline: input dots, processing layers, output",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "AI educators need clear process visuals without brand references.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-35",
+      "day": 12,
+      "slot": 2,
+      "topic": "Inventory alert: stacked boxes and a declining stock-level meter",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Retail software explainers often cover stock management.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-36",
+      "day": 12,
+      "slot": 3,
+      "topic": "Soft blue bokeh frame with an empty center for subtitles",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Readable background plates suit interviews and social clips.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-37",
+      "day": 13,
+      "slot": 1,
+      "topic": "Mortgage payment breakdown as a segmented house-shaped chart",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Real estate educators need clear payment breakdown visuals.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-38",
+      "day": 13,
+      "slot": 2,
+      "topic": "Water conservation: droplets entering a circular usage meter",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Sustainability campaigns benefit from measurable resource imagery.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-39",
+      "day": 13,
+      "slot": 3,
+      "topic": "Vertical neon cyan scan-line transition with a brief blank midpoint",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Short-form tech edits need transitions in vertical format.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-40",
+      "day": 14,
+      "slot": 1,
+      "topic": "Customer support ticket moving through three status columns",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Service software demos need recognizable workflow visuals.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-41",
+      "day": 14,
+      "slot": 2,
+      "topic": "Phishing warning: suspicious message isolated by a red outline",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Security training frequently covers suspicious messages.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-42",
+      "day": 14,
+      "slot": 3,
+      "topic": "Abstract pearl-white 3D rings rotating around empty product space",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Product advertisers need clean premium-looking backgrounds.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-43",
+      "day": 15,
+      "slot": 1,
+      "topic": "Diversified portfolio: colored asset blocks balancing on a scale",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Investment explainers need intuitive risk-spreading metaphors.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-44",
+      "day": 15,
+      "slot": 2,
+      "topic": "Medication adherence: pill icon entering a daily checklist",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Patient education often covers medication routines.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-45",
+      "day": 15,
+      "slot": 3,
+      "topic": "Seamless deep green contour lines flowing like a topographic map",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Nature-inspired loops suit sustainability and outdoor promotions.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-46",
+      "day": 16,
+      "slot": 1,
+      "topic": "Project timeline with milestones lighting up from left to right",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Business presentations frequently illustrate project progress.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-47",
+      "day": 16,
+      "slot": 2,
+      "topic": "Data center energy efficiency: server blocks beside a leaf meter",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Green computing is relevant to enterprise technology campaigns.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-48",
+      "day": 16,
+      "slot": 3,
+      "topic": "Peach-to-cream vertical gradient with floating translucent squares",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Vertical ads need uncluttered backgrounds with text space.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-49",
+      "day": 17,
+      "slot": 1,
+      "topic": "Contactless payment waves linking a card to a generic terminal",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Payment providers need familiar transaction imagery.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-50",
+      "day": 17,
+      "slot": 2,
+      "topic": "Network latency visualized by shortening paths between nodes",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Connectivity vendors need specific performance metaphors.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-51",
+      "day": 17,
+      "slot": 3,
+      "topic": "Iridescent glass rectangles forming a clean title card",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Modern title plates fit technology and creative presentations.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-52",
+      "day": 18,
+      "slot": 1,
+      "topic": "Business risk matrix with a highlighted high-impact cell",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Risk management videos need concrete assessment graphics.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-53",
+      "day": 18,
+      "slot": 2,
+      "topic": "Nutrition facts concept: generic bar chart beside a plate icon",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Wellness educators need simple dietary information visuals.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-54",
+      "day": 18,
+      "slot": 3,
+      "topic": "Diagonal geometric shutter wipe in cobalt and off-white",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Clean geometric wipes are useful across branded edits.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-55",
+      "day": 19,
+      "slot": 1,
+      "topic": "December solstice: abstract sun arc and long shadow on icy blue",
+      "demand": "medium",
+      "competition": "low",
+      "reason": "Seasonal science and greeting videos need flexible solstice imagery.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-56",
+      "day": 19,
+      "slot": 2,
+      "topic": "Carbon reporting: emissions bars shrinking beside a leaf outline",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Businesses increasingly explain emissions measurement.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-57",
+      "day": 19,
+      "slot": 3,
+      "topic": "Mobile app onboarding: three generic cards sliding into place",
+      "demand": "high",
+      "competition": "low",
+      "reason": "App marketers need simple user-journey visuals.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-58",
+      "day": 20,
+      "slot": 1,
+      "topic": "Generative AI prompt entering a box and producing image tiles",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Creative software videos often explain prompt-based generation.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-59",
+      "day": 20,
+      "slot": 2,
+      "topic": "Insurance coverage umbrella sheltering home and car icons",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Insurance ads benefit from familiar coverage metaphors.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-60",
+      "day": 20,
+      "slot": 3,
+      "topic": "Soft charcoal vignette with a slow silver particle orbit",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Dark title backgrounds suit corporate and technology videos.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-61",
+      "day": 21,
+      "slot": 1,
+      "topic": "Christmas red and cream paper-cut trees with central greeting space",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Holiday ads need readable greeting backgrounds.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-62",
+      "day": 21,
+      "slot": 2,
+      "topic": "Christmas gift boxes assembling into a vertical sale frame",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Retailers need seasonal frames for vertical promotions.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-63",
+      "day": 21,
+      "slot": 3,
+      "topic": "Expense reimbursement: receipt icon moving into an approval tray",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Finance teams often explain employee expense workflows.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-64",
+      "day": 22,
+      "slot": 1,
+      "topic": "Christmas emerald and copper ornament border with empty center",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Festive borders can frame greetings and product offers.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-65",
+      "day": 22,
+      "slot": 2,
+      "topic": "Christmas snowflake wipe transition in icy cyan and white",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Holiday editors need short seasonal transitions.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-66",
+      "day": 22,
+      "slot": 3,
+      "topic": "Secure file deletion: document icon dissolving behind a shield",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Privacy services need visuals for secure data disposal.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-67",
+      "day": 23,
+      "slot": 1,
+      "topic": "Christmas Eve candlelight bokeh with a dark green copy-space panel",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Last-minute greetings need calm, legible holiday backgrounds.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-68",
+      "day": 23,
+      "slot": 2,
+      "topic": "Christmas star-shaped gold particle reveal on burgundy",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "A festive reveal works for greetings and retail titles.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-69",
+      "day": 23,
+      "slot": 3,
+      "topic": "Delivery tracking: package icon moving through status checkpoints",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "E-commerce explainers frequently cover order tracking.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-70",
+      "day": 24,
+      "slot": 1,
+      "topic": "Kwanzaa kinara with seven candles and geometric red-green border",
+      "demand": "medium",
+      "competition": "low",
+      "reason": "Kwanzaa greetings need culturally specific seasonal visuals.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-71",
+      "day": 24,
+      "slot": 2,
+      "topic": "Boxing Day sale: bold generic text with cobalt price-tag shapes",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Retailers need timely post-Christmas sale graphics.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-72",
+      "day": 24,
+      "slot": 3,
+      "topic": "Circular economy: product icons looping through reuse and repair",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Sustainability explainers need distinct reuse-process imagery.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-73",
+      "day": 25,
+      "slot": 1,
+      "topic": "Business automation: gears connecting an inbox to a completed task",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Workflow software marketing frequently highlights automation.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-74",
+      "day": 25,
+      "slot": 2,
+      "topic": "Mental wellness concept: tangled line gradually smoothing into waves",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Wellness videos need gentle, nonclinical stress metaphors.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-75",
+      "day": 25,
+      "slot": 3,
+      "topic": "Prismatic light leak overlay sweeping across a black frame",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Editors use light overlays to accent transitions and titles.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-76",
+      "day": 26,
+      "slot": 1,
+      "topic": "Inflation concept: shopping basket beside rising price bars",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Economic commentary frequently illustrates consumer prices.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-77",
+      "day": 26,
+      "slot": 2,
+      "topic": "API connection: two generic software panels exchanging data dots",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Software companies need simple integration visuals.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-78",
+      "day": 26,
+      "slot": 3,
+      "topic": "Minimal sand-colored 3D podium with slowly moving shadows",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Product marketers need neutral stages with open copy space.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-79",
+      "day": 27,
+      "slot": 1,
+      "topic": "Tax document organizer: receipts sorting into labeled folders",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Accounting content needs practical document-management visuals.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-80",
+      "day": 27,
+      "slot": 2,
+      "topic": "Clean energy grid balancing solar, wind and battery icons",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Energy explainers often cover coordination of renewable sources.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-81",
+      "day": 27,
+      "slot": 3,
+      "topic": "Magenta and blue pixel blocks assembling into a glitch wipe",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Digital transitions are useful in gaming and tech edits.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-82",
+      "day": 28,
+      "slot": 1,
+      "topic": "New Year 2027 countdown numerals with midnight-blue light trails",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Countdown graphics support timely New Year videos.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-83",
+      "day": 28,
+      "slot": 2,
+      "topic": "New Year goal planner: blank checklist with gold confetti accents",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Resolution campaigns need flexible planning imagery.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-84",
+      "day": 28,
+      "slot": 3,
+      "topic": "Customer retention: returning arrows circling a star icon",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Marketing explainers frequently discuss repeat customers.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-85",
+      "day": 29,
+      "slot": 1,
+      "topic": "New Year 2027 champagne-gold numeral reveal on deep plum",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Celebration videos need prominent year-specific titles.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-86",
+      "day": 29,
+      "slot": 2,
+      "topic": "New Year fireworks made from geometric line bursts with copy space",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Agencies need festive backgrounds for greetings and ads.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-87",
+      "day": 29,
+      "slot": 3,
+      "topic": "Annual business review: four quarterly bars forming a summary chart",
+      "demand": "high",
+      "competition": "low",
+      "reason": "Year-end reports need concise performance graphics.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-88",
+      "day": 30,
+      "slot": 1,
+      "topic": "New Year's Eve vertical countdown clock with silver confetti",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Social publishers need event-specific vertical countdowns.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-89",
+      "day": 30,
+      "slot": 2,
+      "topic": "2026 to 2027 calendar page flip in minimalist black and gold",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Year-change visuals suit business recaps and greetings.",
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-02-90",
+      "day": 30,
+      "slot": 3,
+      "topic": "New Year toast: abstract clinking glass outlines and rising bubbles",
+      "demand": "high",
+      "competition": "medium",
+      "reason": "Celebration graphics work for party promotions and greetings.",
+      "status": "pending"
+    }
+  ],
+  "history": []
+}
