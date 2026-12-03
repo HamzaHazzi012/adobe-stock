@@ -12,7 +12,10 @@
       "demand": "medium",
       "competition": "low",
       "reason": "Accessibility campaigns need clear, inclusive visual metaphors.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-03T09:04:46.250+05:00",
+      "fileName": "day1-1-high-contrast-captions-on-20261203.mp4",
+      "title": "High Contrast Captions On Text Animation"
     },
     {
       "id": "2026-12-02-2",
@@ -905,5 +908,8 @@
       "status": "pending"
     }
   ],
-  "history": []
+  "history": [
+    "Accessibility Day: animated captions and high-contrast interface icons",
+    "High Contrast Captions On Text Animation"
+  ]
 }
