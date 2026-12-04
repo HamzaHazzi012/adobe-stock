@@ -51,7 +51,10 @@
       "demand": "medium",
       "competition": "medium",
       "reason": "Holiday greetings need recognizable seasonal motion backgrounds.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-05T03:36:16.688+05:00",
+      "fileName": "day2-1-gold-hanukkah-greeting-blue-20261205.mp4",
+      "title": "Gold Hanukkah Greeting on a Midnight Blue Background"
     },
     {
       "id": "2026-12-02-5",
@@ -920,6 +923,8 @@
     "Teal data packets flowing through a branching cloud network",
     "Teal Data Packets Flowing Through a Branching Cloud Network",
     "Cash flow dashboard with coins moving between expense categories",
-    "Coins Moving Between Expense Categories on a Cash Flow Dashboard"
+    "Coins Moving Between Expense Categories on a Cash Flow Dashboard",
+    "Hanukkah nine-candle menorah glowing in midnight blue and gold",
+    "Gold Hanukkah Greeting on a Midnight Blue Background"
   ]
 }
