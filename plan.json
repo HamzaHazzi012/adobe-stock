@@ -38,7 +38,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Small-business finance videos need understandable budget animations.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-05T03:07:30.484+05:00",
+      "fileName": "day1-3-cash-flow-expense-coins-20261205.mp4",
+      "title": "Coins Moving Between Expense Categories on a Cash Flow Dashboard"
     },
     {
       "id": "2026-12-02-4",
@@ -915,6 +918,8 @@
     "Accessibility Day: animated captions and high-contrast interface icons",
     "High Contrast Captions On Text Animation",
     "Teal data packets flowing through a branching cloud network",
-    "Teal Data Packets Flowing Through a Branching Cloud Network"
+    "Teal Data Packets Flowing Through a Branching Cloud Network",
+    "Cash flow dashboard with coins moving between expense categories",
+    "Coins Moving Between Expense Categories on a Cash Flow Dashboard"
   ]
 }
