@@ -25,7 +25,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Cloud service explainers regularly need adaptable network visuals.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-05T03:00:37.634+05:00",
+      "fileName": "day1-2-teal-cloud-network-packets-20261205.mp4",
+      "title": "Teal Data Packets Flowing Through a Branching Cloud Network"
     },
     {
       "id": "2026-12-02-3",
@@ -910,6 +913,8 @@
   ],
   "history": [
     "Accessibility Day: animated captions and high-contrast interface icons",
-    "High Contrast Captions On Text Animation"
+    "High Contrast Captions On Text Animation",
+    "Teal data packets flowing through a branching cloud network",
+    "Teal Data Packets Flowing Through a Branching Cloud Network"
   ]
 }
