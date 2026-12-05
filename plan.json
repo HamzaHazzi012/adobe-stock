@@ -77,7 +77,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Payment security is a recurring business explainer subject.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-05T14:56:21.406+05:00",
+      "fileName": "day2-3-fraud-alert-pulsing-amber-shield-icon-20261205.mp4",
+      "title": "Pulsing Amber Shield Icon for Fraud Alert and Security"
     },
     {
       "id": "2026-12-02-7",
@@ -930,6 +933,8 @@
     "Hanukkah nine-candle menorah glowing in midnight blue and gold",
     "Gold Hanukkah Greeting on a Midnight Blue Background",
     "Hanukkah geometric dreidels and soft gold particles with copy space",
-    "Soft Gold Particles on a Deep Blue Festive Background"
+    "Soft Gold Particles on a Deep Blue Festive Background",
+    "Fraud alert: payment icon enclosed by a pulsing amber shield",
+    "Pulsing Amber Shield Icon for Fraud Alert and Security"
   ]
 }
