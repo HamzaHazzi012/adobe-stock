@@ -90,7 +90,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Businesses frequently illustrate AI-assisted document processing.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-05T21:04:32.448+05:00",
+      "fileName": "day3-1-ai-document-knowledge-graph-network-20261205.mp4",
+      "title": "AI Document Ingestion Knowledge Graph with Connected Data Nodes"
     },
     {
       "id": "2026-12-02-8",
@@ -935,6 +938,8 @@
     "Hanukkah geometric dreidels and soft gold particles with copy space",
     "Soft Gold Particles on a Deep Blue Festive Background",
     "Fraud alert: payment icon enclosed by a pulsing amber shield",
-    "Pulsing Amber Shield Icon for Fraud Alert and Security"
+    "Pulsing Amber Shield Icon for Fraud Alert and Security",
+    "AI workflow: documents become connected nodes and a summary card",
+    "AI Document Ingestion Knowledge Graph with Connected Data Nodes"
   ]
 }
