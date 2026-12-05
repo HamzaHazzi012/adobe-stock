@@ -64,7 +64,10 @@
       "demand": "medium",
       "competition": "low",
       "reason": "A minimalist greeting layout serves seasonal social campaigns.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-05T09:03:28.110+05:00",
+      "fileName": "day2-2-gold-particles-blue-festive-background-20261205.mp4",
+      "title": "Soft Gold Particles on a Deep Blue Festive Background"
     },
     {
       "id": "2026-12-02-6",
@@ -925,6 +928,8 @@
     "Cash flow dashboard with coins moving between expense categories",
     "Coins Moving Between Expense Categories on a Cash Flow Dashboard",
     "Hanukkah nine-candle menorah glowing in midnight blue and gold",
-    "Gold Hanukkah Greeting on a Midnight Blue Background"
+    "Gold Hanukkah Greeting on a Midnight Blue Background",
+    "Hanukkah geometric dreidels and soft gold particles with copy space",
+    "Soft Gold Particles on a Deep Blue Festive Background"
   ]
 }
