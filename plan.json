@@ -129,7 +129,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Logistics explainers benefit from specific disruption scenarios.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-06T21:05:42.727+05:00",
+      "fileName": "day4-1-supply-chain-rerouting-grid-node-20261206.mp4",
+      "title": "Supply Chain Rerouting Around a Blocked Logistics Node"
     },
     {
       "id": "2026-12-02-11",
@@ -950,6 +953,8 @@
     "Vertical coral and violet gradient waves with central text space",
     "Flowing Coral and Violet Waves Background with Copy Space",
     "Medical appointment reminder with calendar and clock icons",
-    "Pulsing Medical Calendar Icon for Patient Appointment Reminder"
+    "Pulsing Medical Calendar Icon for Patient Appointment Reminder",
+    "Supply chain rerouting around a blocked node on a schematic grid",
+    "Supply Chain Rerouting Around a Blocked Logistics Node"
   ]
 }
