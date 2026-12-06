@@ -103,7 +103,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Vertical backgrounds support short-form promotional videos.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-06T09:04:10.345+05:00",
+      "fileName": "day3-2-coral-violet-gradient-waves-background-20261206.mp4",
+      "title": "Flowing Coral and Violet Waves Background with Copy Space"
     },
     {
       "id": "2026-12-02-9",
@@ -940,6 +943,8 @@
     "Fraud alert: payment icon enclosed by a pulsing amber shield",
     "Pulsing Amber Shield Icon for Fraud Alert and Security",
     "AI workflow: documents become connected nodes and a summary card",
-    "AI Document Ingestion Knowledge Graph with Connected Data Nodes"
+    "AI Document Ingestion Knowledge Graph with Connected Data Nodes",
+    "Vertical coral and violet gradient waves with central text space",
+    "Flowing Coral and Violet Waves Background with Copy Space"
   ]
 }
