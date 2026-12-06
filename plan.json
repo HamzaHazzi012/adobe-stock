@@ -116,7 +116,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Healthcare providers need simple patient reminder visuals.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-06T15:05:57.649+05:00",
+      "fileName": "day3-3-medical-appointment-calendar-reminder-20261206.mp4",
+      "title": "Pulsing Medical Calendar Icon for Patient Appointment Reminder"
     },
     {
       "id": "2026-12-02-10",
@@ -945,6 +948,8 @@
     "AI workflow: documents become connected nodes and a summary card",
     "AI Document Ingestion Knowledge Graph with Connected Data Nodes",
     "Vertical coral and violet gradient waves with central text space",
-    "Flowing Coral and Violet Waves Background with Copy Space"
+    "Flowing Coral and Violet Waves Background with Copy Space",
+    "Medical appointment reminder with calendar and clock icons",
+    "Pulsing Medical Calendar Icon for Patient Appointment Reminder"
   ]
 }
