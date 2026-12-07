@@ -142,7 +142,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Neutral title reveals fit lifestyle and corporate edits.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-07T09:23:18.433+05:00",
+      "fileName": "day4-2-warm-ivory-paper-cut-circles-reveal-20261207.mp4",
+      "title": "Warm Ivory Paper Cut Circles Opening for Title Reveal Background"
     },
     {
       "id": "2026-12-02-12",
@@ -955,6 +958,8 @@
     "Medical appointment reminder with calendar and clock icons",
     "Pulsing Medical Calendar Icon for Patient Appointment Reminder",
     "Supply chain rerouting around a blocked node on a schematic grid",
-    "Supply Chain Rerouting Around a Blocked Logistics Node"
+    "Supply Chain Rerouting Around a Blocked Logistics Node",
+    "Warm ivory paper-cut circles opening as a title reveal",
+    "Warm Ivory Paper Cut Circles Opening for Title Reveal Background"
   ]
 }
