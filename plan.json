@@ -155,7 +155,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Accounting software videos need concise workflow illustrations.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-08T15:20:44.879+05:00",
+      "fileName": "day4-3-invoice-approval-green-checkmark-icon-20261208.mp4",
+      "title": "Pulsing Green Checkmark Icon for Invoice Approval and Verification"
     },
     {
       "id": "2026-12-02-13",
@@ -960,6 +963,8 @@
     "Supply chain rerouting around a blocked node on a schematic grid",
     "Supply Chain Rerouting Around a Blocked Logistics Node",
     "Warm ivory paper-cut circles opening as a title reveal",
-    "Warm Ivory Paper Cut Circles Opening for Title Reveal Background"
+    "Warm Ivory Paper Cut Circles Opening for Title Reveal Background",
+    "Invoice approval animation with checklist and green confirmation",
+    "Pulsing Green Checkmark Icon for Invoice Approval and Verification"
   ]
 }
