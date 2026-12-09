@@ -194,7 +194,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Subscription businesses frequently explain recurring billing.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-09T21:07:26.642+05:00",
+      "fileName": "day5-3-subscription-renewal-billing-calendar-20261209.mp4",
+      "title": "Recurring Billing and Subscription Renewal Calendar Icon"
     },
     {
       "id": "2026-12-02-16",
@@ -975,6 +978,8 @@
     "Encrypted files traveling between two abstract server blocks",
     "Encrypted File Transfer Between Secure Server Network Nodes",
     "Sage and cream organic blobs looping behind product copy space",
-    "Soft Sage and Cream Flowing Organic Waves with Copy Space"
+    "Soft Sage and Cream Flowing Organic Waves with Copy Space",
+    "Subscription renewal: circular arrows around a calendar and card",
+    "Recurring Billing and Subscription Renewal Calendar Icon"
   ]
 }
