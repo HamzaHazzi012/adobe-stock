@@ -168,7 +168,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Secure transfer visuals support cybersecurity marketing.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-09T09:05:22.171+05:00",
+      "fileName": "day5-1-encrypted-server-file-transfer-20261209.mp4",
+      "title": "Encrypted File Transfer Between Secure Server Network Nodes"
     },
     {
       "id": "2026-12-02-14",
@@ -965,6 +968,8 @@
     "Warm ivory paper-cut circles opening as a title reveal",
     "Warm Ivory Paper Cut Circles Opening for Title Reveal Background",
     "Invoice approval animation with checklist and green confirmation",
-    "Pulsing Green Checkmark Icon for Invoice Approval and Verification"
+    "Pulsing Green Checkmark Icon for Invoice Approval and Verification",
+    "Encrypted files traveling between two abstract server blocks",
+    "Encrypted File Transfer Between Secure Server Network Nodes"
   ]
 }
