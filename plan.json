@@ -181,7 +181,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Soft product backgrounds work across wellness advertising.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-09T15:09:25.265+05:00",
+      "fileName": "day5-2-sage-cream-organic-waves-copy-space-20261209.mp4",
+      "title": "Soft Sage and Cream Flowing Organic Waves with Copy Space"
     },
     {
       "id": "2026-12-02-15",
@@ -970,6 +973,8 @@
     "Invoice approval animation with checklist and green confirmation",
     "Pulsing Green Checkmark Icon for Invoice Approval and Verification",
     "Encrypted files traveling between two abstract server blocks",
-    "Encrypted File Transfer Between Secure Server Network Nodes"
+    "Encrypted File Transfer Between Secure Server Network Nodes",
+    "Sage and cream organic blobs looping behind product copy space",
+    "Soft Sage and Cream Flowing Organic Waves with Copy Space"
   ]
 }
