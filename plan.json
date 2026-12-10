@@ -207,7 +207,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Energy storage is useful for sustainability explainers.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-10T09:03:47.105+05:00",
+      "fileName": "day6-1-pulsing-battery-clean-energy-storage-20261210.mp4",
+      "title": "Pulsing Battery Icon for Renewable Clean Energy Storage"
     },
     {
       "id": "2026-12-02-17",
@@ -980,6 +983,8 @@
     "Sage and cream organic blobs looping behind product copy space",
     "Soft Sage and Cream Flowing Organic Waves with Copy Space",
     "Subscription renewal: circular arrows around a calendar and card",
-    "Recurring Billing and Subscription Renewal Calendar Icon"
+    "Recurring Billing and Subscription Renewal Calendar Icon",
+    "Battery storage charging from sun and wind icons on a clean grid",
+    "Pulsing Battery Icon for Renewable Clean Energy Storage"
   ]
 }
