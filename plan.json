@@ -220,7 +220,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Editors need polished transitions for business presentations.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-11T09:03:03.428+05:00",
+      "fileName": "day6-2-copper-streak-wipe-navy-transition-20261211.mp4",
+      "title": "Copper Light Streak Wipe Transition on Deep Navy Background"
     },
     {
       "id": "2026-12-02-18",
@@ -985,6 +988,8 @@
     "Subscription renewal: circular arrows around a calendar and card",
     "Recurring Billing and Subscription Renewal Calendar Icon",
     "Battery storage charging from sun and wind icons on a clean grid",
-    "Pulsing Battery Icon for Renewable Clean Energy Storage"
+    "Pulsing Battery Icon for Renewable Clean Energy Storage",
+    "Copper light streak wipe transition on a deep navy background",
+    "Copper Light Streak Wipe Transition on Deep Navy Background"
   ]
 }
