@@ -246,7 +246,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Performance reporting is a frequent corporate video use case.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-11T21:03:01.361+05:00",
+      "fileName": "day7-1-quarterly-kpi-dashboard-chart-20261211.mp4",
+      "title": "Quarterly Business KPI Dashboard with Rising Bar Chart"
     },
     {
       "id": "2026-12-02-20",
@@ -995,6 +998,8 @@
     "Copper light streak wipe transition on a deep navy background",
     "Copper Light Streak Wipe Transition on Deep Navy Background",
     "Patient data privacy shown by a locked medical record icon",
-    "Locked Medical Record Icon Emphasizing Patient Data Privacy"
+    "Locked Medical Record Icon Emphasizing Patient Data Privacy",
+    "Quarterly KPI tiles rising from a subdued charcoal dashboard",
+    "Quarterly Business KPI Dashboard with Rising Bar Chart"
   ]
 }
