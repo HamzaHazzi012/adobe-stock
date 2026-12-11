@@ -233,7 +233,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Healthcare privacy combines two common business topics.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-11T15:06:05.579+05:00",
+      "fileName": "day6-3-locked-medical-record-patient-privacy-20261211.mp4",
+      "title": "Locked Medical Record Icon Emphasizing Patient Data Privacy"
     },
     {
       "id": "2026-12-02-19",
@@ -990,6 +993,8 @@
     "Battery storage charging from sun and wind icons on a clean grid",
     "Pulsing Battery Icon for Renewable Clean Energy Storage",
     "Copper light streak wipe transition on a deep navy background",
-    "Copper Light Streak Wipe Transition on Deep Navy Background"
+    "Copper Light Streak Wipe Transition on Deep Navy Background",
+    "Patient data privacy shown by a locked medical record icon",
+    "Locked Medical Record Icon Emphasizing Patient Data Privacy"
   ]
 }
