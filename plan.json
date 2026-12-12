@@ -285,7 +285,10 @@
       "demand": "medium",
       "competition": "low",
       "reason": "Advocacy campaigns need nonliteral equality imagery.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-12T21:21:50.412+05:00",
+      "fileName": "day8-1-balanced-rings-human-rights-equality-20261212.mp4",
+      "title": "Balanced Rings Animation for Human Rights and Social Justice"
     },
     {
       "id": "2026-12-02-23",
@@ -1010,6 +1013,8 @@
     "Lavender and mint flowing mesh gradient with subtle grain",
     "Flowing Lavender and Mint Gradient Waves Background Loop",
     "Passwordless login: passkey icon unlocking a generic device",
-    "Passkey Lock Icon for Passwordless Login and Cybersecurity"
+    "Passkey Lock Icon for Passwordless Login and Cybersecurity",
+    "Human Rights Day: balanced scales built from diverse colored shapes",
+    "Balanced Rings Animation for Human Rights and Social Justice"
   ]
 }
