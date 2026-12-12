@@ -259,7 +259,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Modern gradient loops serve social ads and presentation backdrops.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-12T09:03:30.013+05:00",
+      "fileName": "day7-2-lavender-mint-gradient-waves-loop-20261212.mp4",
+      "title": "Flowing Lavender and Mint Gradient Waves Background Loop"
     },
     {
       "id": "2026-12-02-21",
@@ -1000,6 +1003,8 @@
     "Patient data privacy shown by a locked medical record icon",
     "Locked Medical Record Icon Emphasizing Patient Data Privacy",
     "Quarterly KPI tiles rising from a subdued charcoal dashboard",
-    "Quarterly Business KPI Dashboard with Rising Bar Chart"
+    "Quarterly Business KPI Dashboard with Rising Bar Chart",
+    "Lavender and mint flowing mesh gradient with subtle grain",
+    "Flowing Lavender and Mint Gradient Waves Background Loop"
   ]
 }
