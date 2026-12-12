@@ -272,7 +272,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Authentication explainers need alternatives to password imagery.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-12T15:03:47.435+05:00",
+      "fileName": "day7-3-passkey-passwordless-login-lock-icon-20261212.mp4",
+      "title": "Passkey Lock Icon for Passwordless Login and Cybersecurity"
     },
     {
       "id": "2026-12-02-22",
@@ -1005,6 +1008,8 @@
     "Quarterly KPI tiles rising from a subdued charcoal dashboard",
     "Quarterly Business KPI Dashboard with Rising Bar Chart",
     "Lavender and mint flowing mesh gradient with subtle grain",
-    "Flowing Lavender and Mint Gradient Waves Background Loop"
+    "Flowing Lavender and Mint Gradient Waves Background Loop",
+    "Passwordless login: passkey icon unlocking a generic device",
+    "Passkey Lock Icon for Passwordless Login and Cybersecurity"
   ]
 }
