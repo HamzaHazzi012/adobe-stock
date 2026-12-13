@@ -311,7 +311,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Editable-looking frames are useful in lifestyle video packages.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-13T15:04:02.443+05:00",
+      "fileName": "day8-3-terracotta-arch-waves-lower-third-20261213.mp4",
+      "title": "Muted Terracotta Waves Flowing for Lower Third Copy Space"
     },
     {
       "id": "2026-12-02-25",
@@ -1020,6 +1023,8 @@
     "Human Rights Day: balanced scales built from diverse colored shapes",
     "Balanced Rings Animation for Human Rights and Social Justice",
     "Distributed backup copies branching from a central file icon",
-    "Central File Icon with Pulsing Rings for Cloud Backup and Storage"
+    "Central File Icon with Pulsing Rings for Cloud Backup and Storage",
+    "Muted terracotta arch shapes sliding into a lower-third frame",
+    "Muted Terracotta Waves Flowing for Lower Third Copy Space"
   ]
 }
