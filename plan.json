@@ -324,7 +324,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Marketing teams repeatedly explain lead conversion.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-13T21:03:32.857+05:00",
+      "fileName": "day9-1-sales-funnel-conversion-checkmark-icon-20261213.mp4",
+      "title": "Sales Lead Conversion Checkmark Icon with Pulsing Funnel Rings"
     },
     {
       "id": "2026-12-02-26",
@@ -1025,6 +1028,8 @@
     "Distributed backup copies branching from a central file icon",
     "Central File Icon with Pulsing Rings for Cloud Backup and Storage",
     "Muted terracotta arch shapes sliding into a lower-third frame",
-    "Muted Terracotta Waves Flowing for Lower Third Copy Space"
+    "Muted Terracotta Waves Flowing for Lower Third Copy Space",
+    "Sales funnel: colored leads narrowing into a conversion check",
+    "Sales Lead Conversion Checkmark Icon with Pulsing Funnel Rings"
   ]
 }
