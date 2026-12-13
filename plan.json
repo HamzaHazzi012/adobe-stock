@@ -298,7 +298,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Backup services need clear data resilience metaphors.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-13T09:03:35.738+05:00",
+      "fileName": "day8-2-file-backup-data-redundancy-icon-20261213.mp4",
+      "title": "Central File Icon with Pulsing Rings for Cloud Backup and Storage"
     },
     {
       "id": "2026-12-02-24",
@@ -1015,6 +1018,8 @@
     "Passwordless login: passkey icon unlocking a generic device",
     "Passkey Lock Icon for Passwordless Login and Cybersecurity",
     "Human Rights Day: balanced scales built from diverse colored shapes",
-    "Balanced Rings Animation for Human Rights and Social Justice"
+    "Balanced Rings Animation for Human Rights and Social Justice",
+    "Distributed backup copies branching from a central file icon",
+    "Central File Icon with Pulsing Rings for Cloud Backup and Storage"
   ]
 }
