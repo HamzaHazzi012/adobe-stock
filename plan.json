@@ -350,7 +350,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Subtle loops provide versatile presentation backgrounds.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-14T15:03:54.167+05:00",
+      "fileName": "day9-3-monochrome-dotted-grid-light-sweep-20261214.mp4",
+      "title": "Seamless Monochrome Dotted Grid with Diagonal Light Sweep"
     },
     {
       "id": "2026-12-02-28",
@@ -1035,6 +1038,8 @@
     "Sales funnel: colored leads narrowing into a conversion check",
     "Sales Lead Conversion Checkmark Icon with Pulsing Funnel Rings",
     "Microscopic-style abstract immune cells surrounding particles",
-    "Microscopic Abstract Immune Cells and Floating Glowing Particles"
+    "Microscopic Abstract Immune Cells and Floating Glowing Particles",
+    "Seamless monochrome dotted grid with a slow diagonal light sweep",
+    "Seamless Monochrome Dotted Grid with Diagonal Light Sweep"
   ]
 }
