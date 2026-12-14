@@ -363,7 +363,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Security vendors need visuals for layered access controls.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-14T21:07:08.824+05:00",
+      "fileName": "day10-1-zero-trust-network-packet-verification-20261214.mp4",
+      "title": "Zero Trust Security Nodes Verifying Moving Data Packets"
     },
     {
       "id": "2026-12-02-29",
@@ -1040,6 +1043,8 @@
     "Microscopic-style abstract immune cells surrounding particles",
     "Microscopic Abstract Immune Cells and Floating Glowing Particles",
     "Seamless monochrome dotted grid with a slow diagonal light sweep",
-    "Seamless Monochrome Dotted Grid with Diagonal Light Sweep"
+    "Seamless Monochrome Dotted Grid with Diagonal Light Sweep",
+    "Zero-trust access: multiple checkpoints verifying a data packet",
+    "Zero Trust Security Nodes Verifying Moving Data Packets"
   ]
 }
