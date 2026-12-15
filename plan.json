@@ -402,7 +402,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Finance channels regularly discuss rate changes.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-15T21:16:06.377+05:00",
+      "fileName": "day11-1-interest-rate-change-trend-chart-20261215.mp4",
+      "title": "Interest Rate Fluctuation Chart Showing Economic Market Trends"
     },
     {
       "id": "2026-12-02-32",
@@ -1055,6 +1058,8 @@
     "Electric vehicle charging icon filling with a blue energy pulse",
     "Electric Vehicle Charging Bolt Icon with Blue Energy Pulse",
     "Burnt orange and lilac liquid ribbon transition on a plain field",
-    "Burnt Orange and Lilac Diagonal Wipe Transition on Plain Field"
+    "Burnt Orange and Lilac Diagonal Wipe Transition on Plain Field",
+    "Interest rate change shown by a percentage dial and moving arrows",
+    "Interest Rate Fluctuation Chart Showing Economic Market Trends"
   ]
 }
