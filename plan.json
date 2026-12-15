@@ -389,7 +389,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Distinctive color pairings help editors vary social transitions.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-15T15:05:27.707+05:00",
+      "fileName": "day10-3-burnt-orange-lilac-wipe-transition-20261215.mp4",
+      "title": "Burnt Orange and Lilac Diagonal Wipe Transition on Plain Field"
     },
     {
       "id": "2026-12-02-31",
@@ -1050,6 +1053,8 @@
     "Zero-trust access: multiple checkpoints verifying a data packet",
     "Zero Trust Security Nodes Verifying Moving Data Packets",
     "Electric vehicle charging icon filling with a blue energy pulse",
-    "Electric Vehicle Charging Bolt Icon with Blue Energy Pulse"
+    "Electric Vehicle Charging Bolt Icon with Blue Energy Pulse",
+    "Burnt orange and lilac liquid ribbon transition on a plain field",
+    "Burnt Orange and Lilac Diagonal Wipe Transition on Plain Field"
   ]
 }
