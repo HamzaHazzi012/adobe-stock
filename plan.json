@@ -428,7 +428,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Particle overlays add polish to titles and product videos.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-16T15:04:18.913+05:00",
+      "fileName": "day11-3-gold-dust-upward-overlay-black-20261216.mp4",
+      "title": "Gold Dust Floating Upward Overlay on Pure Black Background"
     },
     {
       "id": "2026-12-02-34",
@@ -1065,6 +1068,8 @@
     "Interest rate change shown by a percentage dial and moving arrows",
     "Interest Rate Fluctuation Chart Showing Economic Market Trends",
     "Telehealth screen with a generic medical cross and connection rings",
-    "Telehealth Medical Cross Icon with Pulsing Connection Rings"
+    "Telehealth Medical Cross Icon with Pulsing Connection Rings",
+    "Gold dust drifting upward as an overlay on black",
+    "Gold Dust Floating Upward Overlay on Pure Black Background"
   ]
 }
