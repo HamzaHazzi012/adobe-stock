@@ -415,7 +415,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Remote-care services need simple digital health illustrations.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-16T09:07:02.999+05:00",
+      "fileName": "day11-2-telehealth-medical-cross-rings-20261216.mp4",
+      "title": "Telehealth Medical Cross Icon with Pulsing Connection Rings"
     },
     {
       "id": "2026-12-02-33",
@@ -1060,6 +1063,8 @@
     "Burnt orange and lilac liquid ribbon transition on a plain field",
     "Burnt Orange and Lilac Diagonal Wipe Transition on Plain Field",
     "Interest rate change shown by a percentage dial and moving arrows",
-    "Interest Rate Fluctuation Chart Showing Economic Market Trends"
+    "Interest Rate Fluctuation Chart Showing Economic Market Trends",
+    "Telehealth screen with a generic medical cross and connection rings",
+    "Telehealth Medical Cross Icon with Pulsing Connection Rings"
   ]
 }
