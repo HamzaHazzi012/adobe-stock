@@ -441,7 +441,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "AI educators need clear process visuals without brand references.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-16T21:07:37.425+05:00",
+      "fileName": "day12-1-abstract-ai-neural-network-pipeline-20261216.mp4",
+      "title": "Abstract AI Neural Network Pipeline with Data Flowing Through Nodes"
     },
     {
       "id": "2026-12-02-35",
@@ -1070,6 +1073,8 @@
     "Telehealth screen with a generic medical cross and connection rings",
     "Telehealth Medical Cross Icon with Pulsing Connection Rings",
     "Gold dust drifting upward as an overlay on black",
-    "Gold Dust Floating Upward Overlay on Pure Black Background"
+    "Gold Dust Floating Upward Overlay on Pure Black Background",
+    "Abstract AI model pipeline: input dots, processing layers, output",
+    "Abstract AI Neural Network Pipeline with Data Flowing Through Nodes"
   ]
 }
