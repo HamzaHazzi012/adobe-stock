@@ -467,7 +467,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Readable background plates suit interviews and social clips.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-17T15:05:10.806+05:00",
+      "fileName": "day12-3-soft-blue-bokeh-frame-copy-space-20261217.mp4",
+      "title": "Soft Blue Bokeh Light Frame with Empty Center Copy Space"
     },
     {
       "id": "2026-12-02-37",
@@ -1080,6 +1083,8 @@
     "Abstract AI model pipeline: input dots, processing layers, output",
     "Abstract AI Neural Network Pipeline with Data Flowing Through Nodes",
     "Inventory alert: stacked boxes and a declining stock-level meter",
-    "Declining Inventory Stock Level Chart for Retail Alert"
+    "Declining Inventory Stock Level Chart for Retail Alert",
+    "Soft blue bokeh frame with an empty center for subtitles",
+    "Soft Blue Bokeh Light Frame with Empty Center Copy Space"
   ]
 }
