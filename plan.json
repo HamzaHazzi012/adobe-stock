@@ -454,7 +454,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Retail software explainers often cover stock management.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-17T09:05:23.620+05:00",
+      "fileName": "day12-2-declining-inventory-stock-level-chart-20261217.mp4",
+      "title": "Declining Inventory Stock Level Chart for Retail Alert"
     },
     {
       "id": "2026-12-02-36",
@@ -1075,6 +1078,8 @@
     "Gold dust drifting upward as an overlay on black",
     "Gold Dust Floating Upward Overlay on Pure Black Background",
     "Abstract AI model pipeline: input dots, processing layers, output",
-    "Abstract AI Neural Network Pipeline with Data Flowing Through Nodes"
+    "Abstract AI Neural Network Pipeline with Data Flowing Through Nodes",
+    "Inventory alert: stacked boxes and a declining stock-level meter",
+    "Declining Inventory Stock Level Chart for Retail Alert"
   ]
 }
