@@ -480,7 +480,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Real estate educators need clear payment breakdown visuals.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-17T21:08:05.706+05:00",
+      "fileName": "day13-1-mortgage-payment-breakdown-chart-20261217.mp4",
+      "title": "Mortgage Loan Payment Breakdown and Financial Cost Chart"
     },
     {
       "id": "2026-12-02-38",
@@ -1085,6 +1088,8 @@
     "Inventory alert: stacked boxes and a declining stock-level meter",
     "Declining Inventory Stock Level Chart for Retail Alert",
     "Soft blue bokeh frame with an empty center for subtitles",
-    "Soft Blue Bokeh Light Frame with Empty Center Copy Space"
+    "Soft Blue Bokeh Light Frame with Empty Center Copy Space",
+    "Mortgage payment breakdown as a segmented house-shaped chart",
+    "Mortgage Loan Payment Breakdown and Financial Cost Chart"
   ]
 }
