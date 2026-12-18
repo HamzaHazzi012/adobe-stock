@@ -506,7 +506,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Short-form tech edits need transitions in vertical format.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-18T15:05:06.638+05:00",
+      "fileName": "day13-3-neon-cyan-scan-line-wipe-transition-20261218.mp4",
+      "title": "Neon Cyan Scan Line Wipe Transition on Dark Background"
     },
     {
       "id": "2026-12-02-40",
@@ -1095,6 +1098,8 @@
     "Mortgage payment breakdown as a segmented house-shaped chart",
     "Mortgage Loan Payment Breakdown and Financial Cost Chart",
     "Water conservation: droplets entering a circular usage meter",
-    "Water Conservation Circular Gauge and Meter Rings Concept"
+    "Water Conservation Circular Gauge and Meter Rings Concept",
+    "Vertical neon cyan scan-line transition with a brief blank midpoint",
+    "Neon Cyan Scan Line Wipe Transition on Dark Background"
   ]
 }
