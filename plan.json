@@ -519,7 +519,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Service software demos need recognizable workflow visuals.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-18T21:09:08.216+05:00",
+      "fileName": "day14-1-support-ticket-workflow-status-pipeline-20261218.mp4",
+      "title": "Customer Support Ticket Progression Across Workflow Status Columns"
     },
     {
       "id": "2026-12-02-41",
@@ -1100,6 +1103,8 @@
     "Water conservation: droplets entering a circular usage meter",
     "Water Conservation Circular Gauge and Meter Rings Concept",
     "Vertical neon cyan scan-line transition with a brief blank midpoint",
-    "Neon Cyan Scan Line Wipe Transition on Dark Background"
+    "Neon Cyan Scan Line Wipe Transition on Dark Background",
+    "Customer support ticket moving through three status columns",
+    "Customer Support Ticket Progression Across Workflow Status Columns"
   ]
 }
