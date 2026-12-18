@@ -493,7 +493,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Sustainability campaigns benefit from measurable resource imagery.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-18T09:05:29.417+05:00",
+      "fileName": "day13-2-water-conservation-circular-meter-rings-20261218.mp4",
+      "title": "Water Conservation Circular Gauge and Meter Rings Concept"
     },
     {
       "id": "2026-12-02-39",
@@ -1090,6 +1093,8 @@
     "Soft blue bokeh frame with an empty center for subtitles",
     "Soft Blue Bokeh Light Frame with Empty Center Copy Space",
     "Mortgage payment breakdown as a segmented house-shaped chart",
-    "Mortgage Loan Payment Breakdown and Financial Cost Chart"
+    "Mortgage Loan Payment Breakdown and Financial Cost Chart",
+    "Water conservation: droplets entering a circular usage meter",
+    "Water Conservation Circular Gauge and Meter Rings Concept"
   ]
 }
