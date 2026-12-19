@@ -532,7 +532,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Security training frequently covers suspicious messages.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-19T09:03:19.422+05:00",
+      "fileName": "day14-2-phishing-alert-quarantine-file-icon-20261219.mp4",
+      "title": "Phishing Alert File Icon with Pulsing Red Quarantine Warning Rings"
     },
     {
       "id": "2026-12-02-42",
@@ -1105,6 +1108,8 @@
     "Vertical neon cyan scan-line transition with a brief blank midpoint",
     "Neon Cyan Scan Line Wipe Transition on Dark Background",
     "Customer support ticket moving through three status columns",
-    "Customer Support Ticket Progression Across Workflow Status Columns"
+    "Customer Support Ticket Progression Across Workflow Status Columns",
+    "Phishing warning: suspicious message isolated by a red outline",
+    "Phishing Alert File Icon with Pulsing Red Quarantine Warning Rings"
   ]
 }
