@@ -571,7 +571,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Patient education often covers medication routines.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-21T11:04:02.863+05:00",
+      "fileName": "day15-2-daily-medication-routine-title-reveal-20261221.mp4",
+      "title": "Daily Medication Routine Healthcare Title Reveal on Dark Navy"
     },
     {
       "id": "2026-12-02-45",
@@ -1120,6 +1123,8 @@
     "Abstract pearl-white 3D rings rotating around empty product space",
     "Abstract Pearl White 3D Rings Rotating for Product Display",
     "Diversified portfolio: colored asset blocks balancing on a scale",
-    "Diversified Asset Allocation Network Balancing Investment Risk"
+    "Diversified Asset Allocation Network Balancing Investment Risk",
+    "Medication adherence: pill icon entering a daily checklist",
+    "Daily Medication Routine Healthcare Title Reveal on Dark Navy"
   ]
 }
