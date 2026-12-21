@@ -558,7 +558,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Investment explainers need intuitive risk-spreading metaphors.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-21T08:07:24.775+05:00",
+      "fileName": "day15-1-diversified-portfolio-asset-network-20261221.mp4",
+      "title": "Diversified Asset Allocation Network Balancing Investment Risk"
     },
     {
       "id": "2026-12-02-44",
@@ -1115,6 +1118,8 @@
     "Phishing warning: suspicious message isolated by a red outline",
     "Phishing Alert File Icon with Pulsing Red Quarantine Warning Rings",
     "Abstract pearl-white 3D rings rotating around empty product space",
-    "Abstract Pearl White 3D Rings Rotating for Product Display"
+    "Abstract Pearl White 3D Rings Rotating for Product Display",
+    "Diversified portfolio: colored asset blocks balancing on a scale",
+    "Diversified Asset Allocation Network Balancing Investment Risk"
   ]
 }
