@@ -610,7 +610,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Green computing is relevant to enterprise technology campaigns.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-22T17:08:06.913+05:00",
+      "fileName": "day16-2-green-data-center-energy-leaf-icon-20261222.mp4",
+      "title": "Green Computing Leaf Icon for Data Center Energy Efficiency"
     },
     {
       "id": "2026-12-02-48",
@@ -1135,6 +1138,8 @@
     "Seamless deep green contour lines flowing like a topographic map",
     "Deep Green Flowing Topographic Contour Lines Background Loop",
     "Project timeline with milestones lighting up from left to right",
-    "Project Timeline Chart with Sequential Milestone Progress"
+    "Project Timeline Chart with Sequential Milestone Progress",
+    "Data center energy efficiency: server blocks beside a leaf meter",
+    "Green Computing Leaf Icon for Data Center Energy Efficiency"
   ]
 }
