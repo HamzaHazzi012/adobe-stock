@@ -597,7 +597,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Business presentations frequently illustrate project progress.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-22T11:04:22.631+05:00",
+      "fileName": "day16-1-project-timeline-milestone-chart-20261222.mp4",
+      "title": "Project Timeline Chart with Sequential Milestone Progress"
     },
     {
       "id": "2026-12-02-47",
@@ -1130,6 +1133,8 @@
     "Medication adherence: pill icon entering a daily checklist",
     "Daily Medication Routine Healthcare Title Reveal on Dark Navy",
     "Seamless deep green contour lines flowing like a topographic map",
-    "Deep Green Flowing Topographic Contour Lines Background Loop"
+    "Deep Green Flowing Topographic Contour Lines Background Loop",
+    "Project timeline with milestones lighting up from left to right",
+    "Project Timeline Chart with Sequential Milestone Progress"
   ]
 }
