@@ -636,7 +636,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Payment providers need familiar transaction imagery.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-23T17:09:46.562+05:00",
+      "fileName": "day17-1-contactless-payment-nfc-coin-icon-20261223.mp4",
+      "title": "Contactless Tap to Pay Coin Icon with Pulsing NFC Signal Waves"
     },
     {
       "id": "2026-12-02-50",
@@ -1145,6 +1148,8 @@
     "Data center energy efficiency: server blocks beside a leaf meter",
     "Green Computing Leaf Icon for Data Center Energy Efficiency",
     "Peach-to-cream vertical gradient with floating translucent squares",
-    "Peach to Cream Gradient Background with Floating Translucent Squares"
+    "Peach to Cream Gradient Background with Floating Translucent Squares",
+    "Contactless payment waves linking a card to a generic terminal",
+    "Contactless Tap to Pay Coin Icon with Pulsing NFC Signal Waves"
   ]
 }
