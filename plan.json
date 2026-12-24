@@ -649,7 +649,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Connectivity vendors need specific performance metaphors.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-24T08:14:40.130+05:00",
+      "fileName": "day17-2-network-latency-optimization-nodes-20261224.mp4",
+      "title": "Network Latency Reduction Showing Optimized Path Between Nodes"
     },
     {
       "id": "2026-12-02-51",
@@ -1150,6 +1153,8 @@
     "Peach-to-cream vertical gradient with floating translucent squares",
     "Peach to Cream Gradient Background with Floating Translucent Squares",
     "Contactless payment waves linking a card to a generic terminal",
-    "Contactless Tap to Pay Coin Icon with Pulsing NFC Signal Waves"
+    "Contactless Tap to Pay Coin Icon with Pulsing NFC Signal Waves",
+    "Network latency visualized by shortening paths between nodes",
+    "Network Latency Reduction Showing Optimized Path Between Nodes"
   ]
 }
