@@ -662,7 +662,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Modern title plates fit technology and creative presentations.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-24T17:04:26.436+05:00",
+      "fileName": "day17-3-iridescent-glass-title-card-reveal-20261224.mp4",
+      "title": "Iridescent Glass Title Card Reveal for Creative Presentation"
     },
     {
       "id": "2026-12-02-52",
@@ -1155,6 +1158,8 @@
     "Contactless payment waves linking a card to a generic terminal",
     "Contactless Tap to Pay Coin Icon with Pulsing NFC Signal Waves",
     "Network latency visualized by shortening paths between nodes",
-    "Network Latency Reduction Showing Optimized Path Between Nodes"
+    "Network Latency Reduction Showing Optimized Path Between Nodes",
+    "Iridescent glass rectangles forming a clean title card",
+    "Iridescent Glass Title Card Reveal for Creative Presentation"
   ]
 }
