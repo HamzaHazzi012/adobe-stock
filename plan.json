@@ -675,7 +675,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Risk management videos need concrete assessment graphics.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-25T11:08:49.690+05:00",
+      "fileName": "day18-1-business-risk-matrix-title-reveal-20261225.mp4",
+      "title": "Risk Matrix Assessment Title Reveal for Business Risk Management"
     },
     {
       "id": "2026-12-02-53",
@@ -1160,6 +1163,8 @@
     "Network latency visualized by shortening paths between nodes",
     "Network Latency Reduction Showing Optimized Path Between Nodes",
     "Iridescent glass rectangles forming a clean title card",
-    "Iridescent Glass Title Card Reveal for Creative Presentation"
+    "Iridescent Glass Title Card Reveal for Creative Presentation",
+    "Business risk matrix with a highlighted high-impact cell",
+    "Risk Matrix Assessment Title Reveal for Business Risk Management"
   ]
 }
