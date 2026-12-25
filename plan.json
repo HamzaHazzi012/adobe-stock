@@ -701,7 +701,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Clean geometric wipes are useful across branded edits.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-25T17:02:58.781+05:00",
+      "fileName": "day18-3-cobalt-off-white-diagonal-shutter-wipe-20261225.mp4",
+      "title": "Cobalt and Off-White Diagonal Geometric Shutter Wipe Transition"
     },
     {
       "id": "2026-12-02-55",
@@ -1170,6 +1173,8 @@
     "Business risk matrix with a highlighted high-impact cell",
     "Risk Matrix Assessment Title Reveal for Business Risk Management",
     "Nutrition facts concept: generic bar chart beside a plate icon",
-    "Nutrition Facts Bar Chart for Dietary Health and Wellness"
+    "Nutrition Facts Bar Chart for Dietary Health and Wellness",
+    "Diagonal geometric shutter wipe in cobalt and off-white",
+    "Cobalt and Off-White Diagonal Geometric Shutter Wipe Transition"
   ]
 }
