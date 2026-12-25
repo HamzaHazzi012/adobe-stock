@@ -1,29 +1,107 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame, useVideoConfig, random} from 'remotion';
 
-type Props = {primaryColor: string; secondaryColor: string; style?: string; headline?: string; durationInSeconds?: number};
+type Props = {
+  primaryColor: string;
+  secondaryColor: string;
+  style?: string;
+  headline?: string;
+  durationInSeconds?: number;
+};
 
-export const StockLoop: React.FC<Props> = ({primaryColor, secondaryColor}) => {
+const hash = (s: string) => {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+  return h >>> 0;
+};
+
+// A deterministic, frame-based renderer. Existing input props remain supported.
+export const StockLoop: React.FC<Props> = ({
+  primaryColor, secondaryColor, style, headline
+}) => {
   const frame = useCurrentFrame();
   const {durationInFrames, width, height} = useVideoConfig();
-  const t = (frame / durationInFrames) * Math.PI * 2; // seamless loop
-  const angle = 135 + Math.sin(t) * 45;
-  const dots = new Array(60).fill(0).map((_, i) => {
-    const x0 = random('x' + i) * width;
-    const y0 = random('y' + i) * height;
-    const r = 2 + random('r' + i) * 6;
-    const p = random('p' + i) * Math.PI * 2;
-    const x = x0 + Math.cos(t + p) * 40;
-    const y = y0 + Math.sin(t + p) * 40;
-    const o = 0.3 + 0.7 * (0.5 + 0.5 * Math.sin(t * 2 + p));
-    return (
-      <div key={i} style={{position: 'absolute', left: x, top: y, width: r * 2, height: r * 2, borderRadius: '50%',
-        background: primaryColor, opacity: o, boxShadow: `0 0 ${r * 4}px ${primaryColor}`}} />
-    );
-  });
-  return (
-    <AbsoluteFill style={{background: `linear-gradient(${angle}deg, ${secondaryColor}, ${primaryColor}55, ${secondaryColor})`}}>
-      {dots}
-    </AbsoluteFill>
-  );
+  const t = 2 * Math.PI * frame / Math.max(1, durationInFrames);
+  const seed = hash(`${headline || ''}|${style || ''}`);
+  const rnd = (i: number, k: number) => random(`${seed}-${i}-${k}`);
+  const unit = Math.min(width, height) / 1080;
+  const u = (n: number) => n * unit;
+  const s = (style || '').toLowerCase();
+  const families = ['particles', 'waves', 'orbit', 'grid', 'ribbons', 'bars'];
+  let family = families.find(f => s.includes(f));
+  if (!family) {
+    if (/data|chart|analytics|equalizer/.test(s)) family = 'bars';
+    else if (/tech|circuit|network|digital/.test(s)) family = 'grid';
+    else if (/space|planet|radar|circle/.test(s)) family = 'orbit';
+    else if (/liquid|flow|water/.test(s)) family = 'waves';
+    else if (/abstract|ribbon|luxury/.test(s)) family = 'ribbons';
+    else family = families[seed % families.length];
+  }
+  const cx = width / 2, cy = height / 2;
+  const m = Math.min(width, height);
+  const angle = 120 + 15 * Math.sin(t);
+  let artwork: React.ReactNode;
+  if (family === 'particles') {
+    artwork = Array.from({length: 70}, (_, i) => {
+      const x = rnd(i, 0) * width, y = rnd(i, 1) * height;
+      const r = u(2 + 6 * rnd(i, 2)), p = rnd(i, 3) * 2 * Math.PI;
+      return <circle key={i} cx={x + u(25) * Math.cos(t + p)}
+        cy={y + u(25) * Math.sin(t + p)} r={r}
+        fill={primaryColor} opacity={0.25 + 0.2 * (1 + Math.sin(2*t+p))} />;
+    });
+  } else if (family === 'waves') {
+    artwork = Array.from({length: 12}, (_, i) => {
+      const y = height * (i + 1) / 13;
+      const pts = Array.from({length: 81}, (_, j) => {
+        const x = width * j / 80;
+        const yy = y + m * 0.045 * Math.sin(j / 80 * Math.PI * 4 + t + i * 0.45);
+        return `${j === 0 ? 'M' : 'L'} ${x} ${yy}`;
+      }).join(' ');
+      return <path key={i} d={pts} fill="none" stroke={primaryColor}
+        strokeWidth={u(2 + i * 0.4)} opacity={0.25 + i * 0.045} />;
+    });
+  } else if (family === 'orbit') {
+    artwork = Array.from({length: 9}, (_, i) => {
+      const r = m * (0.08 + i * 0.046);
+      const p = t * (i % 2 ? -1 : 1) + i * 0.8;
+      return <g key={i}>
+        <circle cx={cx} cy={cy} r={r} fill="none" stroke={primaryColor}
+          strokeWidth={u(2)} opacity={0.4} />
+        <circle cx={cx+r*Math.cos(p)} cy={cy+r*Math.sin(p)} r={u(7)}
+          fill={primaryColor} />
+      </g>;
+    });
+  } else if (family === 'grid') {
+    const cols = 12, rows = 7;
+    artwork = Array.from({length: cols * rows}, (_, i) => {
+      const col = i % cols, row = Math.floor(i / cols);
+      const x = width * (col + 0.5) / cols, y = height * (row + 0.5) / rows;
+      const opacity = 0.25 + 0.5 * (0.5 + 0.5 * Math.sin(t + col * 0.6 - row * 0.4));
+      return <g key={i} opacity={opacity}>
+        {col < cols-1 && <path d={`M${x} ${y} h${width/cols}`} stroke={primaryColor} strokeWidth={u(2)} />}
+        {row < rows-1 && <path d={`M${x} ${y} v${height/rows}`} stroke={primaryColor} strokeWidth={u(2)} />}
+        <circle cx={x} cy={y} r={u(5)} fill={primaryColor} />
+      </g>;
+    });
+  } else if (family === 'ribbons') {
+    artwork = Array.from({length: 7}, (_, i) => {
+      const y = height * (i / 6);
+      const offset = m * 0.08 * Math.sin(t + i * 0.6);
+      return <path key={i} d={`M ${-m*.2} ${y+offset} C ${width*.25} ${y-m*.3+offset}, ${width*.65} ${y+m*.3-offset}, ${width+m*.2} ${y-offset}`}
+        fill="none" stroke={primaryColor} strokeWidth={m*(0.035+i*.005)}
+        opacity={0.18+i*.035} strokeLinecap="round" />;
+    });
+  } else {
+    artwork = Array.from({length: 32}, (_, i) => {
+      const bw = width * 0.72 / 32, x = width * 0.14 + i * bw;
+      const h = m * (0.08 + 0.25 * (0.5 + 0.5 * Math.sin(t + i * 0.42)) * (0.5 + 0.5 * rnd(i, 1)));
+      return <rect key={i} x={x} y={cy-h/2} width={bw*.65} height={h}
+        rx={u(4)} fill={primaryColor} opacity={0.65} />;
+    });
+  }
+  return <AbsoluteFill style={{background: `linear-gradient(${angle}deg, ${secondaryColor}, ${secondaryColor} 35%, ${primaryColor} 170%)`}}>
+    <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`}>
+      {artwork}
+    </svg>
+  </AbsoluteFill>;
 };
