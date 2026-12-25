@@ -688,7 +688,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Wellness educators need simple dietary information visuals.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-25T14:06:24.600+05:00",
+      "fileName": "day18-2-nutrition-facts-dietary-bar-chart-20261225.mp4",
+      "title": "Nutrition Facts Bar Chart for Dietary Health and Wellness"
     },
     {
       "id": "2026-12-02-54",
@@ -1165,6 +1168,8 @@
     "Iridescent glass rectangles forming a clean title card",
     "Iridescent Glass Title Card Reveal for Creative Presentation",
     "Business risk matrix with a highlighted high-impact cell",
-    "Risk Matrix Assessment Title Reveal for Business Risk Management"
+    "Risk Matrix Assessment Title Reveal for Business Risk Management",
+    "Nutrition facts concept: generic bar chart beside a plate icon",
+    "Nutrition Facts Bar Chart for Dietary Health and Wellness"
   ]
 }
