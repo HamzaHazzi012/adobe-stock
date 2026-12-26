@@ -727,7 +727,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Businesses increasingly explain emissions measurement.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-26T14:11:35.860+05:00",
+      "fileName": "day19-2-carbon-emissions-reduction-bar-chart-20261226.mp4",
+      "title": "Carbon Emissions Reduction Bar Chart for ESG Reporting"
     },
     {
       "id": "2026-12-02-57",
@@ -1180,6 +1183,8 @@
     "Diagonal geometric shutter wipe in cobalt and off-white",
     "Cobalt and Off-White Diagonal Geometric Shutter Wipe Transition",
     "December solstice: abstract sun arc and long shadow on icy blue",
-    "Winter Solstice Long Shadow and Pale Sun Diagonal Wipe Transition"
+    "Winter Solstice Long Shadow and Pale Sun Diagonal Wipe Transition",
+    "Carbon reporting: emissions bars shrinking beside a leaf outline",
+    "Carbon Emissions Reduction Bar Chart for ESG Reporting"
   ]
 }
