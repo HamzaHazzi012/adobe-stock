@@ -714,7 +714,10 @@
       "demand": "medium",
       "competition": "low",
       "reason": "Seasonal science and greeting videos need flexible solstice imagery.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-26T08:09:45.483+05:00",
+      "fileName": "day19-1-winter-solstice-long-shadow-wipe-20261226.mp4",
+      "title": "Winter Solstice Long Shadow and Pale Sun Diagonal Wipe Transition"
     },
     {
       "id": "2026-12-02-56",
@@ -1175,6 +1178,8 @@
     "Nutrition facts concept: generic bar chart beside a plate icon",
     "Nutrition Facts Bar Chart for Dietary Health and Wellness",
     "Diagonal geometric shutter wipe in cobalt and off-white",
-    "Cobalt and Off-White Diagonal Geometric Shutter Wipe Transition"
+    "Cobalt and Off-White Diagonal Geometric Shutter Wipe Transition",
+    "December solstice: abstract sun arc and long shadow on icy blue",
+    "Winter Solstice Long Shadow and Pale Sun Diagonal Wipe Transition"
   ]
 }
