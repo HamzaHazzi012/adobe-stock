@@ -753,7 +753,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Creative software videos often explain prompt-based generation.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-26T20:15:40.683+05:00",
+      "fileName": "day20-1-gen-ai-prompt-synthesis-rings-20261226.mp4",
+      "title": "Generative AI Prompt Image Synthesis with Rotating Tech Rings"
     },
     {
       "id": "2026-12-02-59",
@@ -1190,6 +1193,8 @@
     "Carbon reporting: emissions bars shrinking beside a leaf outline",
     "Carbon Emissions Reduction Bar Chart for ESG Reporting",
     "Mobile app onboarding: three generic cards sliding into place",
-    "Mobile App Onboarding Glowing Particles on Modern Dark Gradient"
+    "Mobile App Onboarding Glowing Particles on Modern Dark Gradient",
+    "Generative AI prompt entering a box and producing image tiles",
+    "Generative AI Prompt Image Synthesis with Rotating Tech Rings"
   ]
 }
