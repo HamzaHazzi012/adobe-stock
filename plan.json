@@ -740,7 +740,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "App marketers need simple user-journey visuals.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-26T17:07:13.817+05:00",
+      "fileName": "day19-3-app-onboarding-glowing-particles-20261226.mp4",
+      "title": "Mobile App Onboarding Glowing Particles on Modern Dark Gradient"
     },
     {
       "id": "2026-12-02-58",
@@ -1185,6 +1188,8 @@
     "December solstice: abstract sun arc and long shadow on icy blue",
     "Winter Solstice Long Shadow and Pale Sun Diagonal Wipe Transition",
     "Carbon reporting: emissions bars shrinking beside a leaf outline",
-    "Carbon Emissions Reduction Bar Chart for ESG Reporting"
+    "Carbon Emissions Reduction Bar Chart for ESG Reporting",
+    "Mobile app onboarding: three generic cards sliding into place",
+    "Mobile App Onboarding Glowing Particles on Modern Dark Gradient"
   ]
 }
