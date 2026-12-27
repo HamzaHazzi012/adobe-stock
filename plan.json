@@ -779,7 +779,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Dark title backgrounds suit corporate and technology videos.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-27T14:10:59.948+05:00",
+      "fileName": "day20-3-charcoal-silver-particle-orbit-loop-20261227.mp4",
+      "title": "Dark Charcoal Vignette with Orbiting Silver Particles Loop"
     },
     {
       "id": "2026-12-02-61",
@@ -1200,6 +1203,8 @@
     "Generative AI prompt entering a box and producing image tiles",
     "Generative AI Prompt Image Synthesis with Rotating Tech Rings",
     "Insurance coverage umbrella sheltering home and car icons",
-    "Insurance Policy Shield Icon with Pulsing Coverage Rings"
+    "Insurance Policy Shield Icon with Pulsing Coverage Rings",
+    "Soft charcoal vignette with a slow silver particle orbit",
+    "Dark Charcoal Vignette with Orbiting Silver Particles Loop"
   ]
 }
