@@ -792,7 +792,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Holiday ads need readable greeting backgrounds.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-27T17:08:57.586+05:00",
+      "fileName": "day21-1-christmas-red-cream-holiday-bokeh-20261227.mp4",
+      "title": "Christmas Red and Cream Holiday Bokeh Background with Copy Space"
     },
     {
       "id": "2026-12-02-62",
@@ -1205,6 +1208,8 @@
     "Insurance coverage umbrella sheltering home and car icons",
     "Insurance Policy Shield Icon with Pulsing Coverage Rings",
     "Soft charcoal vignette with a slow silver particle orbit",
-    "Dark Charcoal Vignette with Orbiting Silver Particles Loop"
+    "Dark Charcoal Vignette with Orbiting Silver Particles Loop",
+    "Christmas red and cream paper-cut trees with central greeting space",
+    "Christmas Red and Cream Holiday Bokeh Background with Copy Space"
   ]
 }
