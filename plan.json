@@ -766,7 +766,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Insurance ads benefit from familiar coverage metaphors.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-27T08:08:42.906+05:00",
+      "fileName": "day20-2-insurance-shield-coverage-icon-20261227.mp4",
+      "title": "Insurance Policy Shield Icon with Pulsing Coverage Rings"
     },
     {
       "id": "2026-12-02-60",
@@ -1195,6 +1198,8 @@
     "Mobile app onboarding: three generic cards sliding into place",
     "Mobile App Onboarding Glowing Particles on Modern Dark Gradient",
     "Generative AI prompt entering a box and producing image tiles",
-    "Generative AI Prompt Image Synthesis with Rotating Tech Rings"
+    "Generative AI Prompt Image Synthesis with Rotating Tech Rings",
+    "Insurance coverage umbrella sheltering home and car icons",
+    "Insurance Policy Shield Icon with Pulsing Coverage Rings"
   ]
 }
