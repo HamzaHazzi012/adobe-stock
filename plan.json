@@ -818,7 +818,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Finance teams often explain employee expense workflows.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-28T11:10:07.249+05:00",
+      "fileName": "day21-3-expense-approval-workflow-network-20261228.mp4",
+      "title": "Expense Reimbursement Approval Workflow with Flowing Data Nodes"
     },
     {
       "id": "2026-12-02-64",
@@ -1215,6 +1218,8 @@
     "Christmas red and cream paper-cut trees with central greeting space",
     "Christmas Red and Cream Holiday Bokeh Background with Copy Space",
     "Christmas gift boxes assembling into a vertical sale frame",
-    "Festive Christmas Sale Confetti Falling on Dark Red Background"
+    "Festive Christmas Sale Confetti Falling on Dark Red Background",
+    "Expense reimbursement: receipt icon moving into an approval tray",
+    "Expense Reimbursement Approval Workflow with Flowing Data Nodes"
   ]
 }
