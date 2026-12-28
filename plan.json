@@ -831,7 +831,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Festive borders can frame greetings and product offers.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-28T14:11:40.918+05:00",
+      "fileName": "day22-1-emerald-copper-christmas-bokeh-border-20261228.mp4",
+      "title": "Emerald and Copper Christmas Bokeh Border with Copy Space"
     },
     {
       "id": "2026-12-02-65",
@@ -1220,6 +1223,8 @@
     "Christmas gift boxes assembling into a vertical sale frame",
     "Festive Christmas Sale Confetti Falling on Dark Red Background",
     "Expense reimbursement: receipt icon moving into an approval tray",
-    "Expense Reimbursement Approval Workflow with Flowing Data Nodes"
+    "Expense Reimbursement Approval Workflow with Flowing Data Nodes",
+    "Christmas emerald and copper ornament border with empty center",
+    "Emerald and Copper Christmas Bokeh Border with Copy Space"
   ]
 }
