@@ -844,7 +844,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Holiday editors need short seasonal transitions.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-30T01:47:12.535+05:00",
+      "fileName": "day22-2-icy-cyan-snowflake-wipe-transition-20261230.mp4",
+      "title": "Icy Cyan and White Winter Snowflake Wipe Transition"
     },
     {
       "id": "2026-12-02-66",
@@ -1225,6 +1228,8 @@
     "Expense reimbursement: receipt icon moving into an approval tray",
     "Expense Reimbursement Approval Workflow with Flowing Data Nodes",
     "Christmas emerald and copper ornament border with empty center",
-    "Emerald and Copper Christmas Bokeh Border with Copy Space"
+    "Emerald and Copper Christmas Bokeh Border with Copy Space",
+    "Christmas snowflake wipe transition in icy cyan and white",
+    "Icy Cyan and White Winter Snowflake Wipe Transition"
   ]
 }
