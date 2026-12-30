@@ -883,7 +883,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "A festive reveal works for greetings and retail titles.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-30T17:09:43.341+05:00",
+      "fileName": "day23-2-christmas-gold-star-burgundy-reveal-20261230.mp4",
+      "title": "Golden Christmas Star Icon with Pulsing Rings on Burgundy"
     },
     {
       "id": "2026-12-02-69",
@@ -1240,6 +1243,8 @@
     "Secure file deletion: document icon dissolving behind a shield",
     "Secure File Deletion and Data Shredding Shield Icon Loop",
     "Christmas Eve candlelight bokeh with a dark green copy-space panel",
-    "Warm Candlelight Bokeh Background with Dark Green Copy Space"
+    "Warm Candlelight Bokeh Background with Dark Green Copy Space",
+    "Christmas star-shaped gold particle reveal on burgundy",
+    "Golden Christmas Star Icon with Pulsing Rings on Burgundy"
   ]
 }
