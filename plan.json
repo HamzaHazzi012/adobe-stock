@@ -896,7 +896,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "E-commerce explainers frequently cover order tracking.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-30T21:28:14.646+05:00",
+      "fileName": "day23-3-delivery-tracking-package-icon-20261230.mp4",
+      "title": "Delivery Tracking Package Icon with Pulsing Status Rings"
     },
     {
       "id": "2026-12-02-70",
@@ -1245,6 +1248,8 @@
     "Christmas Eve candlelight bokeh with a dark green copy-space panel",
     "Warm Candlelight Bokeh Background with Dark Green Copy Space",
     "Christmas star-shaped gold particle reveal on burgundy",
-    "Golden Christmas Star Icon with Pulsing Rings on Burgundy"
+    "Golden Christmas Star Icon with Pulsing Rings on Burgundy",
+    "Delivery tracking: package icon moving through status checkpoints",
+    "Delivery Tracking Package Icon with Pulsing Status Rings"
   ]
 }
