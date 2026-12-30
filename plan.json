@@ -870,7 +870,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Last-minute greetings need calm, legible holiday backgrounds.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-30T11:13:13.119+05:00",
+      "fileName": "day23-1-warm-candlelight-bokeh-dark-green-20261230.mp4",
+      "title": "Warm Candlelight Bokeh Background with Dark Green Copy Space"
     },
     {
       "id": "2026-12-02-68",
@@ -1235,6 +1238,8 @@
     "Christmas snowflake wipe transition in icy cyan and white",
     "Icy Cyan and White Winter Snowflake Wipe Transition",
     "Secure file deletion: document icon dissolving behind a shield",
-    "Secure File Deletion and Data Shredding Shield Icon Loop"
+    "Secure File Deletion and Data Shredding Shield Icon Loop",
+    "Christmas Eve candlelight bokeh with a dark green copy-space panel",
+    "Warm Candlelight Bokeh Background with Dark Green Copy Space"
   ]
 }
