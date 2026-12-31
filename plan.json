@@ -935,7 +935,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Sustainability explainers need distinct reuse-process imagery.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-31T14:04:48.546+05:00",
+      "fileName": "day24-3-circular-economy-headline-reveal-20261231.mp4",
+      "title": "Circular Economy Sustainability Headline Reveal on Deep Green"
     },
     {
       "id": "2026-12-02-73",
@@ -1260,6 +1263,8 @@
     "Kwanzaa kinara with seven candles and geometric red-green border",
     "Kwanzaa Kinara Candle Flame Glowing Particles on Red and Green",
     "Boxing Day sale: bold generic text with cobalt price-tag shapes",
-    "Boxing Day Big Sale Animated Headline on Dark Cobalt Background"
+    "Boxing Day Big Sale Animated Headline on Dark Cobalt Background",
+    "Circular economy: product icons looping through reuse and repair",
+    "Circular Economy Sustainability Headline Reveal on Deep Green"
   ]
 }
