@@ -922,7 +922,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Retailers need timely post-Christmas sale graphics.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-31T11:04:53.739+05:00",
+      "fileName": "day24-2-boxing-day-sale-bold-text-cobalt-20261231.mp4",
+      "title": "Boxing Day Big Sale Animated Headline on Dark Cobalt Background"
     },
     {
       "id": "2026-12-02-72",
@@ -1255,6 +1258,8 @@
     "Delivery tracking: package icon moving through status checkpoints",
     "Delivery Tracking Package Icon with Pulsing Status Rings",
     "Kwanzaa kinara with seven candles and geometric red-green border",
-    "Kwanzaa Kinara Candle Flame Glowing Particles on Red and Green"
+    "Kwanzaa Kinara Candle Flame Glowing Particles on Red and Green",
+    "Boxing Day sale: bold generic text with cobalt price-tag shapes",
+    "Boxing Day Big Sale Animated Headline on Dark Cobalt Background"
   ]
 }
