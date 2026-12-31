@@ -909,7 +909,10 @@
       "demand": "medium",
       "competition": "low",
       "reason": "Kwanzaa greetings need culturally specific seasonal visuals.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2026-12-31T09:06:56.978+05:00",
+      "fileName": "day24-1-kwanzaa-kinara-candle-particles-20261231.mp4",
+      "title": "Kwanzaa Kinara Candle Flame Glowing Particles on Red and Green"
     },
     {
       "id": "2026-12-02-71",
@@ -1250,6 +1253,8 @@
     "Christmas star-shaped gold particle reveal on burgundy",
     "Golden Christmas Star Icon with Pulsing Rings on Burgundy",
     "Delivery tracking: package icon moving through status checkpoints",
-    "Delivery Tracking Package Icon with Pulsing Status Rings"
+    "Delivery Tracking Package Icon with Pulsing Status Rings",
+    "Kwanzaa kinara with seven candles and geometric red-green border",
+    "Kwanzaa Kinara Candle Flame Glowing Particles on Red and Green"
   ]
 }
