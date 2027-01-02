@@ -948,7 +948,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Workflow software marketing frequently highlights automation.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2027-01-02T12:05:52.069+05:00",
+      "fileName": "day25-1-automated-workflow-gear-mechanism-20270102.mp4",
+      "title": "Automated Workflow Gear Mechanism Connecting Digital Tasks"
     },
     {
       "id": "2026-12-02-74",
@@ -1265,6 +1268,8 @@
     "Boxing Day sale: bold generic text with cobalt price-tag shapes",
     "Boxing Day Big Sale Animated Headline on Dark Cobalt Background",
     "Circular economy: product icons looping through reuse and repair",
-    "Circular Economy Sustainability Headline Reveal on Deep Green"
+    "Circular Economy Sustainability Headline Reveal on Deep Green",
+    "Business automation: gears connecting an inbox to a completed task",
+    "Automated Workflow Gear Mechanism Connecting Digital Tasks"
   ]
 }
