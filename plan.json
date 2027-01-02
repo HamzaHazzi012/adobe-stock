@@ -974,7 +974,10 @@
       "demand": "high",
       "competition": "medium",
       "reason": "Editors use light overlays to accent transitions and titles.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2027-01-02T15:02:31.038+05:00",
+      "fileName": "day25-3-prismatic-light-leak-sweep-overlay-20270102.mp4",
+      "title": "Abstract Prismatic Light Leak Sweep Overlay on Black Background"
     },
     {
       "id": "2026-12-02-76",
@@ -1275,6 +1278,8 @@
     "Business automation: gears connecting an inbox to a completed task",
     "Automated Workflow Gear Mechanism Connecting Digital Tasks",
     "Mental wellness concept: tangled line gradually smoothing into waves",
-    "Mental Health Calming Wave Flow Background for Stress Relief"
+    "Mental Health Calming Wave Flow Background for Stress Relief",
+    "Prismatic light leak overlay sweeping across a black frame",
+    "Abstract Prismatic Light Leak Sweep Overlay on Black Background"
   ]
 }
