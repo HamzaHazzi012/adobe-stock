@@ -961,7 +961,10 @@
       "demand": "high",
       "competition": "low",
       "reason": "Wellness videos need gentle, nonclinical stress metaphors.",
-      "status": "pending"
+      "status": "done",
+      "doneAt": "2027-01-02T14:03:58.949+05:00",
+      "fileName": "day25-2-mental-wellness-calming-waves-loop-20270102.mp4",
+      "title": "Mental Health Calming Wave Flow Background for Stress Relief"
     },
     {
       "id": "2026-12-02-75",
@@ -1270,6 +1273,8 @@
     "Circular economy: product icons looping through reuse and repair",
     "Circular Economy Sustainability Headline Reveal on Deep Green",
     "Business automation: gears connecting an inbox to a completed task",
-    "Automated Workflow Gear Mechanism Connecting Digital Tasks"
+    "Automated Workflow Gear Mechanism Connecting Digital Tasks",
+    "Mental wellness concept: tangled line gradually smoothing into waves",
+    "Mental Health Calming Wave Flow Background for Stress Relief"
   ]
 }
